@@ -2,7 +2,7 @@
 
 A Chrome extension that tracks what you play on Spotify's web player and builds your own all-time stats. Everything stays on your computer.
 
-> Made by AI (Claude, by Anthropic). Tested on mock pages, not extensively on the live Spotify site. Not affiliated with Spotify.
+> Made by AI. Not affiliated with Spotify.
 
 ## What it does
 
