@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Spotify Listening Intelligence",
+  "version": "2.1.0",
+  "description": "Private, API-free Spotify listening tracker: watches the Spotify Web Player in your browser, imports your Spotify data export, and ranks your all-time top songs locally.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArKwg+z8rXkZ1ru1r/FA7mZpysXFYyFvm3675ZmFl8D3G1Cu3ckuvzNVy9Ch1KcONcHVCKyWt2wFD35zAh8kWkwZGlZVYy5XOhTv3Zh7eo1+ganGVLzzyoCiLK45f/0ixHu95aflOJnOEIy3TZb5DXEFrmHh7ESCUhJPp5WBr/i8IPHaoUP+p0mDxUGgCYSNXkO0SiGCfbj4iks0ND3edwP1xeabyXR95btfTEX1tBKFiMnfKCPqgq5AVFT0vM1EGkUXM0s0x3S/v3ZRpu0iGjxj7RJhWjVeEy+fMPBlUldThpDbo84wADKr8l5HfSG7Wrv7cTnJDJeN7QgpzBry24wIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Spotify Listening Intelligence",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://open.spotify.com/*"
+      ],
+      "js": [
+        "content/spotify-web.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

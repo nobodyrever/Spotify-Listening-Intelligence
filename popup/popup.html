@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Spotify Listening Intelligence</title>
+<link rel="stylesheet" href="../shared/theme.css"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><strong>Listening Intelligence</strong><span id="status" class="pill">…</span></header>
+  <section class="totals">
+    <div><b id="plays">–</b><small>tracked plays</small></div>
+    <div><b id="time">–</b><small>listening time</small></div>
+  </section>
+  <h3>Top 5 songs (all time)</h3>
+  <div id="top"></div>
+  <footer>
+    <small id="sync">–</small>
+    <small id="diag" class="muted"></small>
+    <div class="actions"><a href="#" id="settingsLink">Settings</a><button class="btn" id="dashBtn">Dashboard</button></div>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body></html>

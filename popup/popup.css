@@ -1,0 +1,12 @@
+body{width:380px;padding:14px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.totals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.totals div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px}
+.totals b{display:block;font-size:20px}
+.error{background:#3a1117;border:1px solid var(--red);padding:8px 10px;border-radius:6px;margin-bottom:10px;font-size:12px}
+#top .rank-row{grid-template-columns:22px 40px 1fr auto;gap:8px;padding:5px 4px}
+#top .rank-row .thumb{width:40px;height:40px}#top .time{display:none}
+#top .rk{font-size:15px}#top .meta .title{font-size:13px}
+#top .plays{font-size:13px}
+footer{margin-top:10px;display:grid;gap:8px}.actions{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.empty{color:var(--muted);padding:12px 4px}

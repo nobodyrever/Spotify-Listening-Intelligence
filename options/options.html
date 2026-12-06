@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Settings – Spotify Listening Intelligence</title>
+<link rel="stylesheet" href="../shared/theme.css">
+<style>body{max-width:720px;margin:32px auto;padding:0 20px}section{margin:18px 0}.msg{margin-top:10px;min-height:20px;color:var(--green2)}</style></head>
+<body>
+  <h1>Settings</h1>
+  <section class="card">
+    <h2>Browser tracking</h2>
+    <label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="web" style="margin-top:3px">
+      <span>Record songs I listen to for 30 s or more in the Spotify Web Player at <b>open.spotify.com</b> in this Chrome.</span></label>
+    <p class="muted">No Spotify account connection, API, Premium or login with this extension is involved. It reads the “now playing” bar of the page you already have open, times how long each song really plays, and stores the result only in this browser. After installing or updating, reload any open Spotify tab once.</p>
+    <p><button class="btn" id="save">Save</button> <a href="#" id="dash">Open dashboard</a></p>
+    <div id="msg" class="msg"></div>
+  </section>
+  <section class="card"><h2>Good to know</h2>
+    <ul class="muted"><li>Only the web player in this browser is watched while a Spotify tab is open (it may be in the background).</li>
+    <li>Your older history comes from Spotify’s data export: dashboard → Import &amp; Backup.</li>
+    <li>Back up regularly (dashboard → Import &amp; Backup); removing the extension deletes its local database.</li></ul></section>
+  <script type="module" src="options.js"></script>
+</body></html>
